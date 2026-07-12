@@ -15,8 +15,6 @@
 
 </div>
 
----
-
 ## 👋 About Me
 
 I'm a Final Year Computer Science student passionate about building modern web applications and exploring AI.
