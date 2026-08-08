@@ -26,9 +26,3 @@ I'm a Final Year Computer Science student passionate about building modern web a
 - 🎮 Gamer and technology enthusiast
 
 ---
-
-<div align="center">
-
-*"Building things, learning continuously, and solving problems one commit at a time."*
-
-</div>
